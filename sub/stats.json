@@ -1,26 +1,25 @@
 {
-  "updated": "2026-11-28T16:12:28Z",
-  "total": 316,
+  "updated": "2026-11-28T20:15:47Z",
+  "total": 304,
   "main": 100,
-  "countries": 31,
-  "unknown_country": 4,
+  "countries": 33,
+  "unknown_country": 2,
   "protocols": {
-    "vless": 274,
-    "hysteria2": 20,
-    "ss": 20,
-    "vmess": 1,
-    "trojan": 1
+    "vless": 272,
+    "hysteria2": 9,
+    "ss": 22,
+    "vmess": 1
   },
   "top_countries": [
     {
-      "iso": "DE",
-      "name": "Германия",
-      "count": 19
-    },
-    {
       "iso": "IL",
       "name": "Израиль",
-      "count": 17
+      "count": 23
+    },
+    {
+      "iso": "DE",
+      "name": "Германия",
+      "count": 20
     },
     {
       "iso": "US",
@@ -30,37 +29,37 @@
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 12
+      "count": 13
     },
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 8
+      "count": 7
     },
     {
       "iso": "GB",
       "name": "Великобритания",
-      "count": 8
+      "count": 5
     },
     {
       "iso": "FI",
       "name": "Финляндия",
-      "count": 5
+      "count": 4
     },
     {
       "iso": "RU",
       "name": "Россия",
-      "count": 3
+      "count": 2
     },
     {
       "iso": "PL",
       "name": "Польша",
-      "count": 3
+      "count": 2
     },
     {
       "iso": "IQ",
       "name": "Ирак",
-      "count": 2
+      "count": 1
     }
   ]
 }
