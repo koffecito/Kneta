@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T10:59:26Z",
-  "total": 391,
+  "updated": "2026-11-29T12:10:07Z",
+  "total": 347,
   "main": 100,
   "countries": 28,
-  "unknown_country": 5,
+  "unknown_country": 7,
   "protocols": {
-    "vless": 355,
+    "vless": 311,
     "hysteria2": 14,
     "ss": 21,
     "vmess": 1
@@ -14,7 +14,7 @@
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 25
+      "count": 26
     },
     {
       "iso": "IL",
@@ -24,7 +24,7 @@
     {
       "iso": "US",
       "name": "США",
-      "count": 13
+      "count": 11
     },
     {
       "iso": "NL",
@@ -52,9 +52,9 @@
       "count": 3
     },
     {
-      "iso": "CH",
-      "name": "Швейцария",
-      "count": 2
+      "iso": "RO",
+      "name": "Румыния",
+      "count": 3
     },
     {
       "iso": "GB",
