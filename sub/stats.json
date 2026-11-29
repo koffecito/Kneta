@@ -1,14 +1,15 @@
 {
-  "updated": "2026-11-29T20:14:29Z",
-  "total": 496,
+  "updated": "2026-11-29T22:02:02Z",
+  "total": 581,
   "main": 100,
-  "countries": 30,
-  "unknown_country": 4,
+  "countries": 37,
+  "unknown_country": 3,
   "protocols": {
-    "vless": 449,
-    "hysteria2": 22,
-    "ss": 23,
-    "vmess": 2
+    "vless": 522,
+    "hysteria2": 29,
+    "ss": 25,
+    "vmess": 3,
+    "trojan": 2
   },
   "top_countries": [
     {
@@ -29,7 +30,7 @@
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 10
+      "count": 9
     },
     {
       "iso": "IT",
@@ -42,8 +43,8 @@
       "count": 6
     },
     {
-      "iso": "RO",
-      "name": "Румыния",
+      "iso": "LV",
+      "name": "Латвия",
       "count": 3
     },
     {
