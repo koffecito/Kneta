@@ -1,14 +1,13 @@
 {
-  "updated": "2026-11-29T04:19:30Z",
-  "total": 508,
+  "updated": "2026-11-29T08:11:48Z",
+  "total": 406,
   "main": 100,
-  "countries": 34,
+  "countries": 31,
   "unknown_country": 3,
   "protocols": {
-    "vless": 458,
-    "hysteria2": 23,
-    "ss": 24,
-    "trojan": 3
+    "vless": 373,
+    "hysteria2": 14,
+    "ss": 19
   },
   "top_countries": [
     {
@@ -19,7 +18,7 @@
     {
       "iso": "IL",
       "name": "Израиль",
-      "count": 23
+      "count": 22
     },
     {
       "iso": "US",
@@ -34,17 +33,17 @@
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 8
+      "count": 7
     },
     {
       "iso": "FI",
       "name": "Финляндия",
-      "count": 5
+      "count": 6
     },
     {
       "iso": "RU",
       "name": "Россия",
-      "count": 2
+      "count": 3
     },
     {
       "iso": "GB",
