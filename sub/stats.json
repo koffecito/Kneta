@@ -1,35 +1,41 @@
 {
-  "updated": "2026-11-30T16:15:26Z",
-  "total": 502,
+  "updated": "2026-11-30T20:22:37Z",
+  "total": 646,
   "main": 100,
-  "countries": 32,
-  "unknown_country": 7,
+  "countries": 41,
+  "unknown_country": 10,
   "protocols": {
-    "vless": 464,
-    "ss": 25,
-    "hysteria2": 10,
-    "trojan": 3
+    "vless": 585,
+    "ss": 24,
+    "hysteria2": 35,
+    "vmess": 1,
+    "trojan": 1
   },
   "top_countries": [
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 34
+      "count": 35
     },
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 13
-    },
-    {
-      "iso": "US",
-      "name": "США",
-      "count": 13
+      "count": 14
     },
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 11
+      "count": 10
+    },
+    {
+      "iso": "US",
+      "name": "США",
+      "count": 10
+    },
+    {
+      "iso": "FI",
+      "name": "Финляндия",
+      "count": 6
     },
     {
       "iso": "IL",
@@ -37,13 +43,8 @@
       "count": 6
     },
     {
-      "iso": "FI",
-      "name": "Финляндия",
-      "count": 4
-    },
-    {
-      "iso": "CH",
-      "name": "Швейцария",
+      "iso": "RU",
+      "name": "Россия",
       "count": 3
     },
     {
@@ -52,13 +53,13 @@
       "count": 3
     },
     {
-      "iso": "CY",
-      "name": "Кипр",
-      "count": 3
+      "iso": "CH",
+      "name": "Швейцария",
+      "count": 2
     },
     {
-      "iso": "RU",
-      "name": "Россия",
+      "iso": "RO",
+      "name": "Румыния",
       "count": 2
     }
   ]
