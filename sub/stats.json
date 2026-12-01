@@ -1,20 +1,19 @@
 {
-  "updated": "2026-12-01T10:22:10Z",
-  "total": 971,
+  "updated": "2026-12-01T10:45:59Z",
+  "total": 709,
   "main": 100,
-  "countries": 37,
-  "unknown_country": 4,
+  "countries": 35,
+  "unknown_country": 5,
   "protocols": {
-    "vless": 777,
-    "ss": 35,
-    "hysteria2": 151,
-    "vmess": 4,
-    "trojan": 4
+    "vless": 529,
+    "ss": 30,
+    "hysteria2": 146,
+    "vmess": 4
   },
   "top_countries": [
     {
-      "iso": "NL",
-      "name": "Нидерланды",
+      "iso": "RU",
+      "name": "Россия",
       "count": 21
     },
     {
@@ -23,28 +22,28 @@
       "count": 18
     },
     {
-      "iso": "RU",
-      "name": "Россия",
-      "count": 15
+      "iso": "NL",
+      "name": "Нидерланды",
+      "count": 11
     },
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 13
+      "count": 10
     },
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 7
+      "count": 8
     },
     {
-      "iso": "FI",
-      "name": "Финляндия",
+      "iso": "EE",
+      "name": "Эстония",
       "count": 4
     },
     {
-      "iso": "IL",
-      "name": "Израиль",
+      "iso": "RO",
+      "name": "Румыния",
       "count": 4
     },
     {
@@ -58,9 +57,9 @@
       "count": 3
     },
     {
-      "iso": "RO",
-      "name": "Румыния",
-      "count": 2
+      "iso": "BG",
+      "name": "Болгария",
+      "count": 3
     }
   ]
 }
