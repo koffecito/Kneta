@@ -1,2 +1,2 @@
 generate_204
-chrome
+firefox
