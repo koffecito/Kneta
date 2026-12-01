@@ -1,41 +1,51 @@
 {
-  "updated": "2026-12-01T12:11:05Z",
-  "total": 695,
+  "updated": "2026-12-01T12:20:09Z",
+  "total": 527,
   "main": 100,
   "countries": 33,
-  "unknown_country": 3,
+  "unknown_country": 2,
   "protocols": {
-    "vless": 466,
-    "ss": 32,
-    "hysteria2": 191,
+    "ss": 20,
+    "vless": 306,
+    "hysteria2": 195,
     "vmess": 4,
     "trojan": 2
   },
   "top_countries": [
     {
-      "iso": "RU",
-      "name": "Россия",
-      "count": 22
-    },
-    {
       "iso": "US",
       "name": "США",
-      "count": 20
+      "count": 22
     },
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 15
-    },
-    {
-      "iso": "IT",
-      "name": "Италия",
-      "count": 7
+      "count": 14
     },
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 7
+      "count": 13
+    },
+    {
+      "iso": "FI",
+      "name": "Финляндия",
+      "count": 6
+    },
+    {
+      "iso": "RU",
+      "name": "Россия",
+      "count": 5
+    },
+    {
+      "iso": "RO",
+      "name": "Румыния",
+      "count": 5
+    },
+    {
+      "iso": "IT",
+      "name": "Италия",
+      "count": 4
     },
     {
       "iso": "EE",
@@ -43,24 +53,14 @@
       "count": 4
     },
     {
+      "iso": "PL",
+      "name": "Польша",
+      "count": 4
+    },
+    {
       "iso": "GB",
       "name": "Великобритания",
-      "count": 4
-    },
-    {
-      "iso": "RO",
-      "name": "Румыния",
-      "count": 4
-    },
-    {
-      "iso": "CH",
-      "name": "Швейцария",
       "count": 3
-    },
-    {
-      "iso": "HK",
-      "name": "Гонконг",
-      "count": 2
     }
   ]
 }
