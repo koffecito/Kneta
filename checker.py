@@ -9,7 +9,6 @@ import json
 import os
 import queue
 import random
-import re
 import socket
 import subprocess
 import sys
@@ -258,19 +257,59 @@ def load_mode(path: str = TYPE_FILE) -> str:
     return "generate_204"
 
 
-def load_excluded_fp(path: str = TYPE_FILE) -> tuple[str, ...]:
+FP_VALUES = {
+    "chrome",
+    "firefox",
+    "safari",
+    "ios",
+    "android",
+    "edge",
+    "360",
+    "qq",
+    "random",
+    "randomized",
+    "randomizednoalpn",
+    "unsafe",
+}
+
+
+def load_unified_fp(path: str = TYPE_FILE) -> str:
     lines = read_type_lines(path)
     if len(lines) < 2:
-        return ()
-    names = [x.strip().lower() for x in re.split(r"[,;\s]+", lines[1]) if x.strip()]
-    return tuple(dict.fromkeys(names))
+        return ""
+    value = lines[1].strip().lower()
+    if not value:
+        return ""
+    if value not in FP_VALUES:
+        print(f"[!] {path}: неизвестный fp '{value}' на второй строке, замена отключена", file=sys.stderr)
+        return ""
+    return value
 
 
-def filter_by_fp(configs: list, excluded: tuple[str, ...]) -> tuple[list, int]:
-    if not excluded:
+def unify_fp(configs: list, value: str) -> tuple[list, int]:
+    if not value:
         return configs, 0
-    kept = [p for p in configs if p.params.get("fp", "").strip().lower() not in excluded]
-    return kept, len(configs) - len(kept)
+    changed = 0
+    for p in configs:
+        current = p.params.get("fp", "").strip()
+        if current and current != value:
+            p.params["fp"] = value
+            if "fp" in p.extra:
+                p.extra["fp"] = value
+            changed += 1
+    return configs, changed
+
+
+def dedupe_configs(configs: list) -> tuple[list, int]:
+    seen: set[str] = set()
+    result = []
+    for p in configs:
+        key = p.key()
+        if key in seen:
+            continue
+        seen.add(key)
+        result.append(p)
+    return result, len(configs) - len(result)
 
 
 #---------
@@ -480,7 +519,7 @@ class ProxyConfig:
             self.port,
             self.user,
             self.password,
-            tuple(sorted(self.params.items())),
+            tuple(sorted((k, v) for k, v in self.params.items() if k != "spx")),
             json.dumps(extra, sort_keys=True, ensure_ascii=False),
         )
 
@@ -680,8 +719,9 @@ class CollectStats:
     invalid: int = 0
     duplicates: int = 0
     unique: int = 0
-    fp_dropped: int = 0
-    fp_names: tuple = ()
+    fp_target: str = ""
+    fp_changed: int = 0
+    fp_merged: int = 0
     by_scheme: Counter = field(default_factory=Counter)
 
 
@@ -1530,7 +1570,11 @@ def build_report(
         f"Неизвестных строк: {collect.unsupported_lines}",
         f"Дубликатов удалено: {collect.duplicates}",
         f"Уникальных конфигов: {collect.unique}",
-        *([f"Отброшено по fp ({', '.join(collect.fp_names)}): {collect.fp_dropped}"] if collect.fp_names else []),
+        *(
+            [f"fp приведён к {collect.fp_target}: изменено {collect.fp_changed}, склеено копий {collect.fp_merged}"]
+            if collect.fp_target
+            else []
+        ),
         f"DNS FAIL: {gate.dns}",
         f"Режим проверки: {mode}",
         f"Проверено Xray: {sum(v for k, v in check.items() if k != 'via_429')}",
@@ -1635,11 +1679,14 @@ def main() -> None:
     print(f"[+] Режим проверки: {mode}")
     configs, collect, source_errors = collect_configs()
     print(f"[+] Найдено: {len(configs)} уникальных конфигов")
-    excluded_fp = load_excluded_fp()
-    configs, collect.fp_dropped = filter_by_fp(configs, excluded_fp)
-    collect.fp_names = excluded_fp
-    if excluded_fp:
-        print(f"[+] Отброшено по fp ({', '.join(excluded_fp)}): {collect.fp_dropped}, осталось {len(configs)}")
+    collect.fp_target = load_unified_fp()
+    configs, collect.fp_changed = unify_fp(configs, collect.fp_target)
+    configs, collect.fp_merged = dedupe_configs(configs)
+    if collect.fp_target:
+        print(
+            f"[+] fp приведён к {collect.fp_target}: изменено {collect.fp_changed}, "
+            f"склеено копий {collect.fp_merged}, осталось {len(configs)}"
+        )
 
     global _geo_cache
     history = load_history()
