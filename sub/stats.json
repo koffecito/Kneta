@@ -1,41 +1,36 @@
 {
-  "updated": "2026-12-01T05:00:45Z",
-  "total": 1114,
+  "updated": "2026-12-01T08:18:20Z",
+  "total": 1115,
   "main": 100,
-  "countries": 41,
-  "unknown_country": 8,
+  "countries": 36,
+  "unknown_country": 4,
   "protocols": {
-    "vless": 1027,
-    "ss": 27,
-    "hysteria2": 52,
-    "trojan": 6,
-    "vmess": 2
+    "vless": 946,
+    "ss": 36,
+    "hysteria2": 114,
+    "trojan": 14,
+    "vmess": 5
   },
   "top_countries": [
     {
-      "iso": "NL",
-      "name": "Нидерланды",
+      "iso": "RU",
+      "name": "Россия",
       "count": 22
     },
     {
-      "iso": "US",
-      "name": "США",
-      "count": 13
+      "iso": "NL",
+      "name": "Нидерланды",
+      "count": 19
     },
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 12
+      "count": 13
     },
     {
-      "iso": "RU",
-      "name": "Россия",
+      "iso": "US",
+      "name": "США",
       "count": 11
-    },
-    {
-      "iso": "DE",
-      "name": "Германия",
-      "count": 9
     },
     {
       "iso": "FI",
@@ -48,13 +43,18 @@
       "count": 6
     },
     {
-      "iso": "CH",
-      "name": "Швейцария",
-      "count": 3
+      "iso": "DE",
+      "name": "Германия",
+      "count": 4
     },
     {
       "iso": "GB",
       "name": "Великобритания",
+      "count": 4
+    },
+    {
+      "iso": "CH",
+      "name": "Швейцария",
       "count": 3
     },
     {
