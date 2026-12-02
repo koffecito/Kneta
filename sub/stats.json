@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-02T08:21:50Z",
-  "total": 468,
+  "updated": "2026-12-02T12:16:47Z",
+  "total": 381,
   "main": 100,
-  "countries": 35,
-  "unknown_country": 2,
+  "countries": 33,
+  "unknown_country": 3,
   "protocols": {
-    "vless": 404,
-    "ss": 30,
-    "hysteria2": 20,
-    "vmess": 4,
-    "trojan": 10
+    "vless": 293,
+    "ss": 26,
+    "hysteria2": 56,
+    "vmess": 2,
+    "trojan": 4
   },
   "top_countries": [
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 16
+      "count": 19
+    },
+    {
+      "iso": "HK",
+      "name": "Гонконг",
+      "count": 15
     },
     {
       "iso": "US",
       "name": "США",
-      "count": 13
+      "count": 9
     },
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 11
+      "count": 9
     },
     {
       "iso": "IT",
       "name": "Италия",
-      "count": 10
+      "count": 8
     },
     {
       "iso": "RU",
       "name": "Россия",
-      "count": 5
-    },
-    {
-      "iso": "PL",
-      "name": "Польша",
-      "count": 5
+      "count": 4
     },
     {
       "iso": "GB",
@@ -48,13 +48,13 @@
       "count": 4
     },
     {
-      "iso": "EE",
-      "name": "Эстония",
+      "iso": "PL",
+      "name": "Польша",
       "count": 4
     },
     {
-      "iso": "SC",
-      "name": "SC",
+      "iso": "FI",
+      "name": "Финляндия",
       "count": 4
     },
     {
