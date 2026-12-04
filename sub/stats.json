@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04T13:47:30Z",
-  "total": 213,
+  "updated": "2026-12-04T16:14:25Z",
+  "total": 261,
   "main": 100,
-  "countries": 28,
-  "unknown_country": 3,
+  "countries": 31,
+  "unknown_country": 4,
   "protocols": {
-    "ss": 11,
+    "ss": 9,
+    "hysteria2": 84,
     "vless": 166,
-    "vmess": 5,
-    "hysteria2": 29,
-    "trojan": 2
+    "vmess": 1,
+    "trojan": 1
   },
   "top_countries": [
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 15
+      "count": 16
     },
     {
       "iso": "US",
@@ -23,29 +23,24 @@
       "count": 14
     },
     {
-      "iso": "IT",
-      "name": "Италия",
-      "count": 11
-    },
-    {
       "iso": "DE",
       "name": "Германия",
-      "count": 10
+      "count": 14
     },
     {
       "iso": "FI",
       "name": "Финляндия",
-      "count": 9
+      "count": 11
     },
     {
-      "iso": "SE",
-      "name": "Швеция",
-      "count": 7
+      "iso": "IT",
+      "name": "Италия",
+      "count": 8
     },
     {
-      "iso": "RU",
-      "name": "Россия",
-      "count": 7
+      "iso": "GB",
+      "name": "Великобритания",
+      "count": 5
     },
     {
       "iso": "PL",
@@ -53,14 +48,19 @@
       "count": 4
     },
     {
-      "iso": "TR",
-      "name": "Турция",
-      "count": 3
+      "iso": "HK",
+      "name": "Гонконг",
+      "count": 4
     },
     {
-      "iso": "SG",
-      "name": "Сингапур",
-      "count": 3
+      "iso": "RU",
+      "name": "Россия",
+      "count": 4
+    },
+    {
+      "iso": "EE",
+      "name": "Эстония",
+      "count": 4
     }
   ]
 }
