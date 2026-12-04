@@ -1,36 +1,26 @@
 {
-  "updated": "2026-12-04T20:14:35Z",
-  "total": 275,
+  "updated": "2026-12-04T22:16:54Z",
+  "total": 347,
   "main": 100,
-  "countries": 32,
-  "unknown_country": 4,
+  "countries": 30,
+  "unknown_country": 2,
   "protocols": {
-    "ss": 9,
-    "hysteria2": 41,
-    "vless": 217,
-    "vmess": 1,
-    "trojan": 7
+    "ss": 16,
+    "hysteria2": 50,
+    "vless": 270,
+    "vmess": 2,
+    "trojan": 9
   },
   "top_countries": [
     {
       "iso": "NL",
       "name": "Нидерланды",
-      "count": 15
+      "count": 18
     },
     {
       "iso": "DE",
       "name": "Германия",
-      "count": 13
-    },
-    {
-      "iso": "US",
-      "name": "США",
-      "count": 11
-    },
-    {
-      "iso": "FI",
-      "name": "Финляндия",
-      "count": 8
+      "count": 16
     },
     {
       "iso": "IT",
@@ -38,8 +28,23 @@
       "count": 7
     },
     {
+      "iso": "US",
+      "name": "США",
+      "count": 7
+    },
+    {
+      "iso": "FI",
+      "name": "Финляндия",
+      "count": 7
+    },
+    {
       "iso": "GB",
       "name": "Великобритания",
+      "count": 6
+    },
+    {
+      "iso": "EE",
+      "name": "Эстония",
       "count": 6
     },
     {
@@ -56,11 +61,6 @@
       "iso": "CH",
       "name": "Швейцария",
       "count": 5
-    },
-    {
-      "iso": "EE",
-      "name": "Эстония",
-      "count": 4
     }
   ]
 }
